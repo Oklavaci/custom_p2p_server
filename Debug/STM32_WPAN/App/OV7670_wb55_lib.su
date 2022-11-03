@@ -1,0 +1,5 @@
+../STM32_WPAN/App/OV7670_wb55_lib.c:123:5:ov7670_read	24	static
+../STM32_WPAN/App/OV7670_wb55_lib.c:139:5:ov7670_write	32	static
+../STM32_WPAN/App/OV7670_wb55_lib.c:150:5:ov7670_init	8	static
+../STM32_WPAN/App/OV7670_wb55_lib.c:163:5:ov7670_config	16	static
+../STM32_WPAN/App/OV7670_wb55_lib.c:181:6:get_frame	24	static
